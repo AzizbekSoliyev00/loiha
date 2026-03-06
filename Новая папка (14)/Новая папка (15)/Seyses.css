@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.QQQ{
+    padding: 35px;
+    width: 1200px; 
+    height: 500px;
+    background-color: rgb(240, 254, 255);
+}
+img{
+    width:  320px;
+    height: 200px;
+}
+.WWW{
+    width:320px;
+    height: 430px;
+    background-color: rgb(240, 240, 240);
+    border-radius: 10px;
+}
+.WWW p{
+    
+}
